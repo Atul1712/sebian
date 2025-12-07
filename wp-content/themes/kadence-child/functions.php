@@ -2815,7 +2815,7 @@ function display_product_rating() {
 
     // Final output
     return sprintf(
-        '<div class="custom-rating-container">%s %s</div>',
+        '<div class="custom-rating">%s %s</div>',
         $stars_html,
         $review_text
     );
